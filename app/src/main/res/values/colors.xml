@@ -1,0 +1,7 @@
+<resources>
+    <color name="travel_primary">#246B62</color>
+    <color name="travel_on_primary">#FFFFFF</color>
+    <color name="travel_secondary">#A66B42</color>
+    <color name="travel_on_secondary">#FFFFFF</color>
+    <color name="travel_background">#F7F7F3</color>
+</resources>
