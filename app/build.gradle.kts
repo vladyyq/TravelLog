@@ -63,5 +63,4 @@ dependencies {
     implementation("androidx.camera:camera-camera2:1.6.2")
     implementation("androidx.camera:camera-lifecycle:1.6.2")
     implementation("androidx.camera:camera-view:1.6.2")
-    implementation("com.google.firebase:firebase-common-ktx:23.0.0")
 }
