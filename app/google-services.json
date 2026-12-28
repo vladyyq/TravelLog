@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "249166011035",
+    "project_id": "travellog-627ff",
+    "storage_bucket": "travellog-627ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249166011035:android:ce36ba4d750b35c863c43e",
+        "android_client_info": {
+          "package_name": "com.example.travellog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlW92FGDGqiHnNZz8hqbQVmdRrPLV_iZo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
